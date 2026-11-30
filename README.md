@@ -17,5 +17,5 @@ int b = 20 + a;
 ```
 
 🙌🙌🙌
-:raised_hands: :raised_hands:  :raised_hands: 
+:raised_hands: :raised_hands: :raised_hands: 
 
